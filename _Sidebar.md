@@ -1,7 +1,8 @@
 - [首页 / 常见问题](Home)
-- 软件工具指南
-  - Github 账号注册
-  - Gitbook
+- 编辑指南
+  - [账号注册与登陆](注册-Github---Gitbook-账号)
+  - [Gitbook.com 上在线编辑](在-Gitbook.com-上在线编辑)
+  - [写作大纲](写作大纲)
+  - 风格指南
+- 其他工具  
   - BTSync
-- 写作大纲
-- 风格指南

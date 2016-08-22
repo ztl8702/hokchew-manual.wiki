@@ -57,7 +57,7 @@ Gitbook 可以导出成网页、PDF或者**任何格式**。
  2. [注册账号](%E6%B3%A8%E5%86%8C-Github---Gitbook-%E8%B4%A6%E5%8F%B7)
  3. 通知管理员添加权限
  4. 开始编辑。有多种编辑方式的选择：
-   - [在-Gitbook.com-上在线编辑](在-Gitbook.com-上在线编辑)
+   - [在 Gitbook.com 上在线编辑](在-Gitbook.com-上在线编辑)
    - 在 Github 上在线编辑
-   - 使用 Gitbook Editor 桌面客户端
+   - [使用 Gitbook Editor 桌面客户端](https://kingofamani.gitbooks.io/git-teach/content/chapter_6_gitbook/chapter_6_gitbookgitbook2.html)
    - 【进阶】会 Git 的，可以直接 clone 仓库，在本地用你喜欢的编辑器编辑。 [Git教程](https://kingofamani.gitbooks.io/git-teach/content/index.html)

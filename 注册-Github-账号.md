@@ -26,20 +26,19 @@
 
 ## 1. 访问 https://gitbook.com
 
-
-![Reg4][.image/reg4.png]
+![Reg4](.image/reg4.png)
 
 点击 Login with your Github account
 
 ## 2. 用 Github 账户登陆
 
-![Reg5][.image/reg5.png]
+![Reg5](.image/reg5.png)
 
 > 如果你已经登陆，则直接跳到下一步
 
 ## 3. 授权 Gitbook 使用你的 Github 账号
 
-![Reg6][.image/reg6.png]
+![Reg6](.image/reg6.png)
 
 ## 4. 你应该会收到一份 Gitbook 的验证邮件，请点击验证链接
 
@@ -47,4 +46,4 @@
 
 ## 5. 当管理员添加你的权限之后，你就可以看到要编辑的书啦
 
-![Reg7][.image/reg7.png]
+![Reg7](.image/reg7.png)

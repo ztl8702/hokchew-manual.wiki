@@ -30,7 +30,7 @@
 
 # 用 Github 账号登录 Gitbook
 
-## 1. 访问 https://gitbook.com
+## 1. 访问 https://www.gitbook.com
 
 ![Reg4](.image/reg4.png)
 

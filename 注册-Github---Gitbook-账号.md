@@ -14,11 +14,17 @@
 
 ## 4. Step 3 直接按 skip this step 跳過即可
 
-![Reg2](.image/reg3.png)
+![Reg3](.image/reg3.png)
 
 ## 5. 到你的邮箱，接收 Github 验证邮件，点击验证链接
 
-## 6. 将你的 Github _用户名和注册邮箱_告诉管理员，管理员会给你修改权限。
+## 6. 设置头像和昵称
+
+为了能让其他编辑者认出你，请前往 https://github.com/settings/profile 设置昵称和头像。
+
+![Reg3.5](.image/reg3.1.png)
+
+## 7. 将你的 Github _用户名和注册邮箱_告诉管理员，管理员会给你修改权限。
 
 > 我們的 Github 倉庫是 https://github.com/MindongLab/hokchew-manual/
 

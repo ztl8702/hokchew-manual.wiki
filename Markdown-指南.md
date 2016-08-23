@@ -12,6 +12,6 @@
 如果你想要更方便，更可视化的编辑器，可以试试以下软件：
  - [Cmd Markdown](https://www.zybuluo.com/cmd/)
  - [Texts](http://www.texts.io/)
- - [StackEdit[(https://stackedit.io/)
+ - [StackEdit](https://stackedit.io/)
 
 **你不一定要在线编辑。**如果在线编辑器载入缓慢，你可以在本地编辑之后，再将 Markdown 代码复制粘贴到在线编辑器里保存。

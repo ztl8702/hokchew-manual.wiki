@@ -21,3 +21,19 @@
 潮语拼音教程的代码： https://github.com/Kahaani/gatian
 
 在每个文件页面点击 Raw 即可看到代码，比如 https://raw.githubusercontent.com/Kahaani/gatian/master/chapter1/section02.md
+
+# 特殊格式
+
+## 脚注
+```markdown
+
+文本文本要插入腳註的[^1] 地方
+文本文本文本文本
+文本文本
+
+然後在文末
+
+[^1] 某某，1999, 某某出版社
+
+
+```

@@ -15,3 +15,9 @@
  - [StackEdit](https://stackedit.io/)
 
 **你不一定要在线编辑。**如果在线编辑器载入缓慢，你可以在本地编辑之后，再将 Markdown 代码复制粘贴到在线编辑器里保存。
+
+## 范例
+
+潮语拼音教程的代码： https://github.com/Kahaani/gatian
+
+在每个文件页面点击 Raw 即可看到代码，比如 https://raw.githubusercontent.com/Kahaani/gatian/master/chapter1/section02.md

@@ -2,6 +2,7 @@
 - 编辑指南
   - [账号注册与登陆](注册-Github---Gitbook-账号)
   - [Gitbook.com 上在线编辑](在-Gitbook.com-上在线编辑)
+  - [Markdown 指南](Markdown 指南)
   - [写作大纲](写作大纲)
   - [风格指南](风格指南)
 - 其他工具  

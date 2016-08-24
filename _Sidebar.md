@@ -1,9 +1,10 @@
 - [首页 / 常见问题](Home)
-- 编辑指南
+- 写作指南
+  - [写作大纲](https://shimo.im/doc/pccYLlX5LNgVcrD4)
+  - [风格指南](风格指南)
+- 技术指南
   - [账号注册与登陆](注册-Github---Gitbook-账号)
   - [Gitbook.com 上在线编辑](在-Gitbook.com-上在线编辑)
   - [Markdown 指南](Markdown 指南)
-  - [写作大纲](https://shimo.im/doc/pccYLlX5LNgVcrD4)
-  - [风格指南](风格指南)
-- 其他工具  
-  - BTSync
+  - 其他工具  
+    - BTSync

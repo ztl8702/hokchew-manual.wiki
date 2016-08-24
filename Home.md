@@ -32,11 +32,12 @@
 
 
 ## 使用什么工具编辑？
-我们将使用 Gitbook 作为电子书编辑、管理、生成工具。Gitbook 基于 git，因此自然带有**版本管理**、**协作编辑**等功能。程序员应对此非常熟悉。**非技术人士也无需担心，本手册将教会你使用 Gitbook，你也可以随时寻求技术人员的帮助。** 
-
-Gitbook 可以导出成网页、PDF或者**任何格式**。 
-
-我们使用 Markdown 作为编辑语言。Markdown 很好学，详见[Markdown 指南](Markdown 指南)。
+| 目的 | 工具  |  备注 |
+|---|---|---|
+| 头脑风暴，资料汇整 | [石墨](http://shimo.im/) |可以实时协作，无需登录，方便快速记录 idea  |
+| 写作格式 | Markdown | 我们使用 Markdown 作为编辑语言。Markdown 很好学，详见[Markdown 指南](Markdown 指南)。  |
+| 版本管理、电子书生成 | Gitbook | Gitbook 基于 git，因此自然带有**版本管理**、**协作编辑**等功能。 **非技术人士也无需担心，本手册将教会你使用 Gitbook，你也可以随时寻求技术人员的帮助。**  |
+| 项目管理 | Github Wiki  |   |
 
 一个 Gitbook 电子书的样本： [潮州话拼音教程](http://kahaani.github.io/gatian/)
 

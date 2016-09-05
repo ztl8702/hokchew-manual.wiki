@@ -45,7 +45,7 @@
 
 这是目前（草案）的编辑流程：
 
-![process](.image/process.png)
+![process](wiki/.image/process.png)
 
 关于排版与内容分离，参见[这篇文章](https://theinitium.com/article/20160721-opinion-bobbytung-ebook/)。
 

@@ -1,5 +1,3 @@
-> # 由于 GFW 导致 Gitbook 及　Github 访问缓慢，我们正在寻找解决办法替代方案。在此期间，请诸位自备科学上网工具。
-
 # 常见问题 FAQ
 
 ## 写作目的和目标是什么？
@@ -45,9 +43,9 @@
 
 不需要。作为内容写作者/编辑，你只需要关注**內容**。排版将由另外的团队解决。
 
-事实上，我们选择使用 Gitbook，就是希望内容尽可能与排版分离。内容以**纯文本格式**存在。
+这是目前（草案）的编辑流程：
 
-![](https://d3jl5c1btygfur.cloudfront.net/media/image/2016/07/c5efd845ba02499da80dedf9cb788018.jpg?imageView2/1/w/1080/h/720/format/jpg)
+![process](.image/process.png)
 
 关于排版与内容分离，参见[这篇文章](https://theinitium.com/article/20160721-opinion-bobbytung-ebook/)。
 

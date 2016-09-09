@@ -5,6 +5,7 @@
   - [资源/参考书]()
 - 技术指南
   - [账号注册与登陆](注册-Github---Gitbook-账号)
+  - [疑难字指南](疑难字查询与显示)
   - [Gitbook.com 上在线编辑](在-Gitbook.com-上在线编辑)
   - [Markdown 指南](Markdown 指南)
   - 其他工具  

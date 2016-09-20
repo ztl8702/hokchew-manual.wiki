@@ -1,6 +1,6 @@
 - [首页 / 常见问题](Home)
 - 写作指南
-  - [写作大纲](http://pad.radiumz.org/p/outline)
+  - [写作大纲](https://pad.radiumz.org/p/bQosqA1lle)
   - [风格指南](风格指南)
   - [资源/参考书]()
 - 技术指南

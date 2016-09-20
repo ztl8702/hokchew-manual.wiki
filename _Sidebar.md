@@ -1,6 +1,6 @@
 - [首页 / 常见问题](Home)
 - 写作指南
-  - [写作大纲](https://pad.radiumz.org/p/bQosqA1lle)
+  - [写作大纲](https://pad.radiumz.org/p/r.3e2dfba5e27ba30f867ac845b29a95bc)
   - [风格指南](风格指南)
   - [资源/参考书]()
 - 技术指南

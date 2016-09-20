@@ -32,7 +32,7 @@
 ## 使用什么工具编辑？
 | 目的 | 工具  |  备注 |
 |---|---|---|
-| 头脑风暴，资料汇整 | [石墨](http://shimo.im/) |可以实时协作，无需登录，方便快速记录 idea  |
+| 头脑风暴，资料汇整 | [Etherpad](http://pad.radiumz.org/) |可以实时协作，无需登录，方便快速记录 idea  |
 | 写作格式 | Markdown | 我们使用 Markdown 作为编辑语言。Markdown 很好学，详见[Markdown 指南](Markdown 指南)。  |
 | 版本管理、电子书生成 | Gitbook | Gitbook 基于 git，因此自然带有**版本管理**、**协作编辑**等功能。 **非技术人士也无需担心，本手册将教会你使用 Gitbook，你也可以随时寻求技术人员的帮助。**  |
 | 项目管理 | Github Wiki  | 待定 |

@@ -35,8 +35,8 @@
 | 目的 | 工具  |  备注 |
 |---|---|---|
 | 头脑风暴，资料汇整 | [Etherpad](http://pad.radiumz.org/) |可以实时协作，无需登录，方便快速记录 idea  |
-| 写作格式 | Markdown | 我们使用 Markdown 作为编辑语言。Markdown 很好学，详见[Markdown 指南](Markdown 指南)。  |
-| 版本管理、电子书生成 | Gitbook | Gitbook 基于 git，因此自然带有**版本管理**、**协作编辑**等功能。 **非技术人士也无需担心，本手册将教会你使用 Gitbook，你也可以随时寻求技术人员的帮助。**  |
+| 写作格式 | ~~Markdown~~ | ~~我们使用 Markdown 作为编辑语言。Markdown 很好学，详见[Markdown 指南](Markdown 指南)。~~  |
+| 版本管理、电子书生成 | ~~Gitbook~~ | ~~Gitbook 基于 git，因此自然带有**版本管理**、**协作编辑**等功能。 **非技术人士也无需担心，本手册将教会你使用 Gitbook，你也可以随时寻求技术人员的帮助。**~~  |
 | 项目管理 | Github Wiki  | 待定 |
 
 一个 Gitbook 电子书的样本： [潮州话拼音教程](http://kahaani.github.io/gatian/)
@@ -59,10 +59,10 @@
 
 ## 从哪里开始？
  1. 加入QQ群
- 2. [注册账号](%E6%B3%A8%E5%86%8C-Github---Gitbook-%E8%B4%A6%E5%8F%B7)
- 3. 通知管理员添加权限
- 4. 开始编辑。有多种编辑方式的选择：
-   - [在 Gitbook.com 上在线编辑](在-Gitbook.com-上在线编辑)
-   - 在 Github 上在线编辑
-   - [使用 Gitbook Editor 桌面客户端](https://kingofamani.gitbooks.io/git-teach/content/chapter_6_gitbook/chapter_6_gitbookgitbook2.html)
-   - 【进阶】会 Git 的，可以直接 clone 仓库，在本地用你喜欢的编辑器编辑。 [Git教程](https://kingofamani.gitbooks.io/git-teach/content/index.html)
+ 2. ~~[注册账号](%E6%B3%A8%E5%86%8C-Github---Gitbook-%E8%B4%A6%E5%8F%B7)~~
+ 3. ~~通知管理员添加权限~~
+ 4. ~~开始编辑。有多种编辑方式的选择：~~
+   - ~~[在 Gitbook.com 上在线编辑](在-Gitbook.com-上在线编辑)~~
+   - ~~在 Github 上在线编辑~~
+   - ~~[使用 Gitbook Editor 桌面客户端](https://kingofamani.gitbooks.io/git-teach/content/chapter_6_gitbook/chapter_6_gitbookgitbook2.html)~~
+   - ~~【进阶】会 Git 的，可以直接 clone 仓库，在本地用你喜欢的编辑器编辑。 [Git教程](https://kingofamani.gitbooks.io/git-teach/content/index.html)~~

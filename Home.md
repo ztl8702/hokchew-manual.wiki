@@ -20,7 +20,7 @@
    - 软件技术人员
    等等。~~
 
-> 参看[**用户故事**]（https://pad.radiumz.org/p/userstory） 
+> 参看 [用户故事](https://pad.radiumz.org/p/userstory)
 
 ## 这是一本福州话课本吗？
 
